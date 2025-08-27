@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Greet User Function</title>
+</head>
+<body>
+  <h1 id="output"></h1>
+
+  <script>
+    
+    function greetUser(name) {
+      let message = "Hello, " + name + "!";
+      console.log(message); 
+      document.getElementById("output").innerText = message; 
+    }
+
+    greetUser("John");
+  </script>
+</body>
+</html>
